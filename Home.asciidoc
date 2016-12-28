@@ -1,0 +1,1 @@
+Welcome to the shell-ceph-deploy-czh wiki!
